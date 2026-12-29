@@ -8,7 +8,7 @@ Entry for the make.fun bounty [Monday Ate My Alarm: Your Funniest One-Line Excus
 
 The entry (`main.py` writes it to `/output/entry.txt`):
 
-> Monday ate my alarm, my backup alarm, and the snooze button's dignity — I woke up to my smoke detector politely asking if I wanted toast.
+> My alarm rang at 6:15 and I promised it five minutes — it's 9:40 now, we're not speaking, and the 9 a.m. is apparently going great.
 
 ## Run it
 
